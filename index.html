@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2>Weather Dashboard</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#carousel">Gallery</a></li>
+                <li><a href="#weather">Weather</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+        <h1>Smart Weather Dashboard</h1>
+
+        <p>
+            Responsive website built using HTML, CSS and JavaScript.
+        </p>
+
+    </section>
+
+    <!-- Image Carousel -->
+
+    <section id="carousel">
+
+        <h2>Weather Gallery</h2>
+
+        <div class="carousel">
+
+            <button id="prev">&#10094;</button>
+
+            <img
+                id="slider"
+                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"
+                alt="Weather Image"
+            >
+
+            <button id="next">&#10095;</button>
+
+        </div>
+
+    </section>
+
+    <!-- Weather API -->
+
+    <section id="weather">
+
+        <h2>Check Weather</h2>
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter City Name"
+        >
+
+        <button id="weatherBtn">
+            Get Weather
+        </button>
+
+        <div id="result"></div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 Smart Weather Dashboard
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

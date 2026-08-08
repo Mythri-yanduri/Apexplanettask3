@@ -1,0 +1,230 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fa;
+    color:#333;
+}
+
+/* Navigation */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0d6efd;
+    color:white;
+    padding:18px 40px;
+}
+
+.navbar h2{
+    font-size:28px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+}
+
+.navbar ul li{
+    margin-left:20px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.navbar ul li a:hover{
+    color:yellow;
+}
+
+/* Hero Section */
+.hero{
+    text-align:center;
+    padding:70px 20px;
+    background:#eaf3ff;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+/* Image Carousel */
+
+#carousel{
+    padding:50px;
+    text-align:center;
+}
+
+#carousel h2{
+    margin-bottom:20px;
+}
+
+.carousel{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+.carousel img{
+    width:700px;
+    height:400px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.carousel button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:15px 20px;
+    font-size:22px;
+    cursor:pointer;
+    border-radius:50%;
+}
+
+.carousel button:hover{
+    background:#084298;
+}
+
+/* Weather Section */
+
+#weather{
+    text-align:center;
+    padding:50px;
+}
+
+#weather h2{
+    margin-bottom:20px;
+}
+
+#city{
+    width:300px;
+    padding:12px;
+    font-size:16px;
+    border:1px solid #999;
+    border-radius:5px;
+}
+
+#weatherBtn{
+    padding:12px 20px;
+    margin-left:10px;
+    background:#198754;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+#weatherBtn:hover{
+    background:#146c43;
+}
+
+/* Weather Result */
+
+#result{
+    margin-top:30px;
+    width:350px;
+    margin-left:auto;
+    margin-right:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    font-size:18px;
+}
+
+/* Footer */
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* =======================
+   Responsive Design
+======================= */
+
+/* Tablet */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .navbar ul{
+        flex-direction:column;
+        margin-top:15px;
+    }
+
+    .navbar ul li{
+        margin:10px 0;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .carousel{
+        flex-direction:column;
+    }
+
+    .carousel img{
+        width:90%;
+        height:300px;
+    }
+
+    #city{
+        width:90%;
+        margin-bottom:15px;
+    }
+
+    #weatherBtn{
+        margin-left:0;
+        width:90%;
+    }
+
+    #result{
+        width:90%;
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:480px){
+
+    .hero h1{
+        font-size:26px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .navbar h2{
+        font-size:22px;
+    }
+
+    .carousel img{
+        height:220px;
+    }
+
+}
